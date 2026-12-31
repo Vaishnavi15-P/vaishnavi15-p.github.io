@@ -1,0 +1,18 @@
+# Only publish reviewed portfolio files. Add new assets explicitly.
+*
+!/.gitignore
+!/README.md
+!/index.html
+!/profile.jpeg
+!/favicon.svg
+!/assets/
+!/assets/images/
+!/assets/resume/
+!/assets/images/agronova.png
+!/assets/images/AUARAG.png
+!/assets/images/certchainai.png
+!/assets/images/cgpa.png
+!/assets/images/crop.png
+!/assets/images/currency.png
+!/assets/images/Hybridml.png
+!/assets/resume/Vaishnavi_Resume.pdf
